@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/pocketnotesapp/static/css/main.4c14f58e.css",
+    "main.js": "/pocketnotesapp/static/js/main.0eb646e6.js",
+    "index.html": "/pocketnotesapp/index.html",
+    "main.4c14f58e.css.map": "/pocketnotesapp/static/css/main.4c14f58e.css.map",
+    "main.0eb646e6.js.map": "/pocketnotesapp/static/js/main.0eb646e6.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.4c14f58e.css",
+    "static/js/main.0eb646e6.js"
+  ]
+}
